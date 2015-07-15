@@ -5,7 +5,7 @@ The `get-uri` Node.js module aims to support as many protocols supported by `cur
 | Protocol  | `get-uri` Implementation?                                            |
 |:---------:|:--------------------------------------------------------------------:|
 | `dict`    |  ✗                                                                   |
-| `file`    | [✓][https://github.com/TooTallNate/node-get-uri/blob/master/file.js] |
+| `file`    | [✓](https://github.com/TooTallNate/node-get-uri/blob/master/file.js) |
 
 `curl(1)` supported protocols:
 
