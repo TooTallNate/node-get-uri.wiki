@@ -6,7 +6,22 @@ The `get-uri` Node.js module aims to support as many protocols supported by `cur
 |:---------:|:--------------------------------------------------------------------:|
 | `dict`    |  ✗                                                                   |
 | `file`    | [✓](https://github.com/TooTallNate/node-get-uri/blob/master/file.js) |
-
-`curl(1)` supported protocols:
-
-dict, file, ftp, ftps, gopher, http, https, imap, imaps, ldap, ldaps, pop3, pop3s, rtmp, rtsp, scp, sftp, smtp, smtps, telnet and tftp
+| `ftp`     | [✓](https://github.com/TooTallNate/node-get-uri/blob/master/ftp.js)  |
+| `ftps`    |  ✗                                                                   |
+| `gopher`  |  ✗                                                                   |
+| `http`    | [✓](https://github.com/TooTallNate/node-get-uri/blob/master/http.js) |
+| `https`   | [✓](https://github.com/TooTallNate/node-get-uri/blob/master/https.js) |
+| `imap`    |  ✗                                                                   |
+| `imaps`   |  ✗                                                                   |
+| `ldap`    |  ✗                                                                   |
+| `ldaps`   |  ✗                                                                   |
+| `pop3`    |  ✗                                                                   |
+| `pop3s`   |  ✗                                                                   |
+| `rtmp`    |  ✗                                                                   |
+| `rtsp`    |  ✗                                                                   |
+| `scp`     |  ✗                                                                   |
+| `sftp`    |  ✗                                                                   |
+| `smtp`    |  ✗                                                                   |
+| `smtps`   |  ✗                                                                   |
+| `telnet`  |  ✗                                                                   |
+| `tftp`    |  ✗                                                                   |
